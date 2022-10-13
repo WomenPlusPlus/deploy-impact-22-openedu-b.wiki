@@ -31,7 +31,14 @@ For those who registered in our common Azure Cloud
 
 - [Sign in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli)
 
-- [Accessing blobes over the cli](https://learn.microsoft.com/en-us/cli/azure/storage/blob?view=azure-cli-latest)
+- [Accessing blobs over the cli](https://learn.microsoft.com/en-us/cli/azure/storage/blob?view=azure-cli-latest)
+
+Example: list blobs
+
+```bash
+az storage account show-connection-string --name openedualldata
+az storage blob list -c alldatastorage --connection-string "<connection string>"
+```
 
 ## Using SDKs
 
