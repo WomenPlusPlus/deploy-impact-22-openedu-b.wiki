@@ -30,3 +30,9 @@ For those who registered in our common Azure Cloud
 - [Install the cli](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
 
 - [Sign in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli)
+
+- [Accessing blobes over the cli](https://learn.microsoft.com/en-us/cli/azure/storage/blob?view=azure-cli-latest)
+
+## Using SDKs
+
+These are libraries which one install, depending on the preferred programming language. I can create further description on demand for example for Python or for Go
