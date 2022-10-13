@@ -22,3 +22,9 @@ curl -X GET -H "x-ms-version:2021-08-06" -H "x-ms-date:$(date -Ru | sed 's/\+000
 ```bash
 curl -X PUT -H "x-ms-version:2021-08-06" -H "x-ms-date:$(date -Ru | sed 's/\+0000/GMT/')" -H "Content-Type:image/jpg" -F "image=@DSC08114.JPG" -H "x-ms-blob-type:BlockBlob" 'https://openedualldata.blob.core.windows.net/alldatastorage/DSC08114.JPG?<key_from_mascha>'
 ```
+
+## Using azure-cli
+
+For those who registered in our common Azure Cloud
+
+- [Install the cli](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
