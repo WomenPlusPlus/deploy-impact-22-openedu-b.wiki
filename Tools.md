@@ -28,3 +28,5 @@ curl -X PUT -H "x-ms-version:2021-08-06" -H "x-ms-date:$(date -Ru | sed 's/\+000
 For those who registered in our common Azure Cloud
 
 - [Install the cli](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
+
+- [Sign in](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli)
