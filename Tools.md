@@ -43,3 +43,14 @@ az storage blob list -c alldatastorage --connection-string "<connection string>"
 ## Using SDKs
 
 These are libraries which one install, depending on the preferred programming language. I can create further description on demand for example for Python or for Go
+
+# Master VM
+
+For now all other ingrastructer will be set up in one ´docker-compose´ on a Master VM. Also there you can run any of your services.
+The machine now is very small, once you feel it does not keep up, let me know, I will enlarge it.
+
+## Connecting over ssh
+
+- Send mascha your public [ssh key](https://www.ssh.com/academy/ssh/keygen)
+
+- run `ssh azureuser@20.13.34.93`
