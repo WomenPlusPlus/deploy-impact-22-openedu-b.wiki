@@ -66,3 +66,7 @@ user: postgres
 pw: vfifif
 db: openedub
 ```
+
+# Ontology tools
+
+The most useful what I have found so far is this comment: https://stackoverflow.com/a/29386030/7635884
