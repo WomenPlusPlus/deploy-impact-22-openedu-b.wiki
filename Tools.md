@@ -53,14 +53,14 @@ The machine now is very small, once you feel it does not keep up, let me know, I
 
 - Send mascha your public [ssh key](https://www.ssh.com/academy/ssh/keygen)
 
-- run `ssh azureuser@20.13.34.93`
+- run `ssh azureuser@4.231.57.204`
 
 # Postgres
 
 This is our own postgres database. To connect to it use your favotite database viewer and connect using the following settings:
 
 ```bash
-host: 20.13.34.93
+host: 4.231.57.204
 port: 2345
 user: postgres
 pw: vfifif
